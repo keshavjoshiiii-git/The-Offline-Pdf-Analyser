@@ -1,0 +1,4 @@
+flask
+pymupdf
+sentence-transformers
+numpy
